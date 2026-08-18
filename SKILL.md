@@ -3,7 +3,6 @@ name: video-mix
 description: "video, mix, picture, side, pip, watermark, chroma, 子母畫面, 雙畫面, 左右並排, 浮水印"
 version: 1.0.0
 tools: Bash, Read, Write
-disable-model-invocation: true
 ---
 
 # Video Mix — 影片合成配方
