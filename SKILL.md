@@ -1,6 +1,6 @@
 ---
 name: video-mix
-description: "video, mix, picture, side, pip, watermark, chroma, 子母畫面, 雙畫面, 左右並排, 浮水印"
+description: "video, mix, picture, side, pip, watermark, chroma, 子母畫面, 雙畫面, 左右並排, 浮水印。剪接合併用 /video-edit，格式轉換與壓縮用 /video-core，音軌處理用 /video-audio，不確定用 /prompt-router"
 version: 1.0.0
 tools: Bash, Read, Write
 ---
