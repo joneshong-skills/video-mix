@@ -7,7 +7,7 @@ tools: Bash, Read, Write
 
 # Video Mix — 影片合成配方
 
-ffmpeg `filter_complex` 直接執行，不依賴 video-ops lib。輸出至 `~/workshop/outputs/video-mix/`。
+ffmpeg `filter_complex` 直接執行，不依賴 video-ops lib。輸出至 `~/.claude/outputs/video-mix/`。
 
 ## Agent Delegation
 
@@ -15,7 +15,7 @@ ffmpeg `filter_complex` 直接執行，不依賴 video-ops lib。輸出至 `~/wo
 
 ```
 Main context（釐清參數、確認路徑）
-  └─ Task(subagent_type: media, prompt: "用以下 ffmpeg 命令合成… 輸出至 ~/workshop/outputs/video-mix/")
+  └─ Task(subagent_type: media, prompt: "用以下 ffmpeg 命令合成… 輸出至 ~/.claude/outputs/video-mix/")
        └─ 回傳：輸出路徑、實際執行命令
 ```
 
@@ -221,7 +221,7 @@ ffmpeg -i main.mp4 -i pip.mp4 -i watermark.png \
 ## 輸出命名慣例
 
 ```
-~/workshop/outputs/video-mix/{YYYY-MM-DD-HHMMSS}-{op}.mp4
+~/.claude/outputs/video-mix/{YYYY-MM-DD-HHMMSS}-{op}.mp4
 ```
 
 範例：`2026-06-06-143022-pip.mp4`、`2026-06-06-143500-sbs.mp4`
